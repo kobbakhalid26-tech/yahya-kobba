@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Réservation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Application de Réservation</h1>
+    </header>
+
+    <div class="container">
+
+        <form id="reservationForm">
+
+            <input type="text" id="nom" placeholder="Nom" required>
+
+            <input type="text" id="prenom" placeholder="Prénom" required>
+
+            <input type="date" id="date" required>
+
+            <input type="number" id="personnes" placeholder="Nombre de personnes" required>
+
+            <select id="chambre">
+                <option>Simple</option>
+                <option>Double</option>
+                <option>Suite</option>
+            </select>
+
+            <button type="submit">Ajouter Réservation</button>
+
+        </form>
+
+        <h2>Liste des Réservations</h2>
+
+        <div id="listeReservations"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
